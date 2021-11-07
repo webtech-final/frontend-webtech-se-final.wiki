@@ -1,10 +1,10 @@
 Welcome to the frontend-webtech-final wiki!
 
-product
+#product
 
 ในส่วนของ product พวกเราจะมีการสร้าง personas, UI flows ที่ https://miro.com/app/board/o9J_lzIB8Sw=/
 
-process
+#process
 
 https://tetris-vs.atlassian.net/jira/software/projects/TV/boards/1
 
